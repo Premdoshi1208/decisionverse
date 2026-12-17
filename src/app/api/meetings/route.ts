@@ -11,6 +11,8 @@ import { AI_EXECUTIVES, ExecutiveId } from '@/lib/executives';
 
 const VALID_EXEC_IDS = Object.keys(AI_EXECUTIVES) as ExecutiveId[];
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(req: NextRequest) {
   try {
     const sessionId = getSessionIdFromRequest(req);

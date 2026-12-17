@@ -8,6 +8,8 @@ import {
   checkRateLimit,
 } from '@/lib/session';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(req: NextRequest) {
   try {
     const sessionId = getSessionIdFromRequest(req);

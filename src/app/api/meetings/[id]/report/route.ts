@@ -3,6 +3,8 @@ import { getSessionIdFromRequest, ensureGuestSession, checkRateLimit } from '@/l
 import { generateFinalDecisionReport } from '@/lib/orchestrator';
 import { query } from '@/lib/db';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(
   req: NextRequest,
   { params }: { params: { id: string } }
